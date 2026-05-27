@@ -1,0 +1,168 @@
+<nav class="navbar">
+
+  <h1 class="logo">Glow Skin</h1>
+
+  <div class="search-box">
+
+    <input
+      type="text"
+      [(ngModel)]="busca"
+      placeholder="Buscar produto..."
+    >
+
+    <button type="button" class="search-btn">
+      <img src="lupa.png" alt="buscar">
+    </button>
+
+  </div>
+
+  <div class="nav-links">
+
+    <button type="button" (click)="pagina='home'">
+      Home
+    </button>
+
+    <button type="button" (click)="pagina='produtos'">
+      Produtos
+    </button>
+
+    <button type="button" (click)="pagina='conta'">
+      Conta
+    </button>
+
+  </div>
+
+  <div class="icons">
+
+    <button
+      type="button"
+      class="cart-btn"
+      (click)="pagina='carrinho'"
+    >
+      <img src="carrinho.png" alt="carrinho">
+    </button>
+
+    <span>{{ carrinho.length }}</span>
+
+  </div>
+
+</nav>
+
+<section *ngIf="pagina === 'home'" class="home">
+
+  <div class="hero-image">
+    <img src="skincare.png" alt="skincare">
+  </div>
+
+</section>
+
+<section *ngIf="pagina === 'produtos'" class="produtos">
+
+  <h2>Produtos</h2>
+
+  <button class="api-btn" (click)="adicionarProdutoAPI()">
+  +
+</button>
+
+  <div class="cards">
+
+    <div
+      class="card"
+      *ngIf="busca === '' || 'arencia cleanse'.includes(busca.toLowerCase())"
+    >
+
+      <img src="cleanser.png" alt="cleanser">
+
+      <h3>Arencia Cleanse</h3>
+
+      <p>R$ 89,90</p>
+
+      <button (click)="adicionarCarrinho('Arencia Cleanse', 'cleanser.png', 89.90)">
+  Adicionar
+</button>
+
+    </div>
+
+    <div
+      class="card"
+      *ngIf="busca === '' || 'serum anua'.includes(busca.toLowerCase())"
+    >
+
+      <img src="serum.png" alt="serum">
+
+      <h3>Serum Anua</h3>
+
+      <p>R$ 120,90</p>
+
+      <button (click)="adicionarCarrinho('Serum Anua', 'serum.png', 120.90)">
+  Adicionar
+</button>
+
+    </div>
+
+    <div
+      class="card"
+      *ngIf="busca === '' || 'innisfree moisturizer'.includes(busca.toLowerCase())"
+    >
+
+      <img src="moisturizer.png" alt="moisturizer">
+
+      <h3>Innisfree Moisturizer</h3>
+
+      <p>R$ 99,99</p>
+
+      <button (click)="adicionarCarrinho('Innisfree Moisturizer', 'moisturizer.png', 99.99)">
+  Adicionar
+</button>
+
+    </div>
+
+  </div>
+
+</section>
+
+<section *ngIf="pagina === 'conta'" class="conta">
+
+  <div class="conta-container">
+
+    <h2>Minha Conta</h2>
+
+    <input type="text" placeholder="Digite seu nome">
+
+    <input type="email" placeholder="Digite seu email">
+
+    <input type="password" placeholder="Digite sua senha">
+
+    <button>Entrar</button>
+
+    <p class="criar-conta">Nao possui conta? Criar conta</p>
+
+  </div>
+
+</section>
+
+<section *ngIf="pagina === 'carrinho'" class="conta">
+
+  <div class="conta-container">
+
+    <h2>Meu Carrinho</h2>
+
+    <div *ngFor="let produto of carrinho; let i = index">
+
+      <img [src]="produto.imagem" width="100">
+
+      <p>{{ produto.nome }}</p>
+
+      <p>R$ {{ produto.preco }}</p>
+
+      <button (click)="removerProduto(i)">
+        Remover
+      </button>
+
+    </div>
+
+    <h3>Total: R$ {{ getTotal() }}</h3>
+
+  </div>
+
+</section>

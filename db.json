@@ -1,0 +1,101 @@
+{
+  "produtos": [
+    {
+      "id": "1",
+      "nome": "Arencia Cleanse",
+      "preco": 89.9,
+      "imagem": "cleanser.png"
+    },
+    {
+      "id": "2",
+      "nome": "Serum Anua",
+      "preco": 120.9,
+      "imagem": "serum.png"
+    },
+    {
+      "id": "3",
+      "nome": "Innisfree Moisturizer",
+      "preco": 99.99,
+      "imagem": "moisturizer.png"
+    },
+    {
+      "nome": "Novo Produto",
+      "preco": 50,
+      "imagem": "produto.png",
+      "id": "haiDhomVCEk"
+    },
+    {
+      "nome": "Novo Produto",
+      "preco": 50,
+      "imagem": "produto.png",
+      "id": "8hFA8rHSinU"
+    },
+    {
+      "nome": "Novo Produto",
+      "preco": 50,
+      "imagem": "produto.png",
+      "id": "xPTG0yRREPY"
+    },
+    {
+      "nome": "Novo Produto",
+      "preco": 50,
+      "imagem": "produto.png",
+      "id": "oJOR7uYfGSI"
+    },
+    {
+      "nome": "Novo Produto",
+      "preco": 50,
+      "imagem": "produto.png",
+      "id": "TYL06-71-1A"
+    },
+    {
+      "nome": "Novo Produto",
+      "preco": 50,
+      "imagem": "produto.png",
+      "id": "-rwWZFZA2Yk"
+    },
+    {
+      "nome": "Novo Produto",
+      "preco": 50,
+      "imagem": "produto.png",
+      "id": "wtmKdbpvsF8"
+    },
+    {
+      "nome": "Novo Produto",
+      "preco": 50,
+      "imagem": "produto.png",
+      "id": "MJzicDXqcXg"
+    },
+    {
+      "nome": "Novo Produto",
+      "preco": 50,
+      "imagem": "produto.png",
+      "id": "d0l_K7_r6a8"
+    },
+    {
+      "nome": "Novo Produto",
+      "preco": 50,
+      "imagem": "produto.png",
+      "id": "yx1BFu2vIiE"
+    },
+    {
+      "nome": "Novo Produto",
+      "preco": 50,
+      "imagem": "produto.png",
+      "id": "uF58Rxvfg2g"
+    },
+    {
+      "nome": "Novo Produto",
+      "preco": 50,
+      "imagem": "produto.png",
+      "id": "98PiW9aRFiI"
+    },
+    {
+      "nome": "Novo Produto",
+      "preco": 50,
+      "imagem": "produto.png",
+      "id": "xOw0a7uqXro"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

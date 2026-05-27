@@ -1,0 +1,247 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap');
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  background:#dfe5c8;
+  font-family:'Playfair Display', serif;
+}
+
+.navbar{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:25px 70px;
+  background:#dfe5c8;
+  width:100%;
+}
+
+.logo{
+  font-size:55px;
+  font-weight:700;
+  white-space:nowrap;
+}
+
+.search-box{
+  display:flex;
+  align-items:center;
+  background:white;
+  border-radius:40px;
+  padding:10px 18px;
+  width:380px;
+  box-shadow:0 4px 10px rgba(0,0,0,0.08);
+}
+
+.search-box input{
+  border:none;
+  outline:none;
+  background:transparent;
+  width:100%;
+  font-size:16px;
+  font-family:'Playfair Display', serif;
+}
+
+.search-btn{
+  background:none;
+  border:none;
+  cursor:pointer;
+}
+
+.search-btn img{
+  width:18px;
+}
+
+.nav-links{
+  display:flex;
+  align-items:center;
+  gap:35px;
+}
+
+.nav-links button{
+  background:none;
+  border:none;
+  font-size:20px;
+  cursor:pointer;
+  font-family:'Playfair Display', serif;
+}
+
+.icons{
+  display:flex;
+  align-items:center;
+  gap:20px;
+}
+
+.cart-btn{
+  background:none;
+  border:none;
+  cursor:pointer;
+}
+
+.cart-btn img{
+  width:30px;
+  height:30px;
+}
+
+.home{
+  margin-top:20px;
+}
+
+.hero-image img{
+  width:100%;
+  height:650px;
+  object-fit:cover;
+  object-position:center;
+  display:block;
+}
+
+.produtos{
+  padding:40px;
+  text-align:center;
+}
+
+.produtos h2{
+  font-size:52px;
+  margin-bottom:40px;
+}
+
+.cards{
+  display:flex;
+  justify-content:center;
+  gap:30px;
+  flex-wrap:wrap;
+}
+
+.card{
+  width:250px;
+  padding:25px;
+  background:white;
+  border-radius:24px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.1);
+  transition:0.3s;
+  text-align:center;
+}
+
+.card:hover{
+  transform:translateY(-10px);
+}
+
+.card img{
+  width:100%;
+  height:250px;
+  object-fit:contain;
+  border-radius:15px;
+}
+
+.card h3{
+  font-size:26px;
+  margin-top:15px;
+  margin-bottom:10px;
+}
+
+.card p{
+  font-size:18px;
+  margin-bottom:15px;
+}
+
+.card button{
+  width:100%;
+  padding:12px;
+  background:#b7c29a;
+  color:white;
+  border:none;
+  border-radius:12px;
+  font-size:16px;
+  cursor:pointer;
+}
+
+.conta{
+  padding:40px;
+  text-align:center;
+}
+
+.conta h2{
+  font-size:52px;
+  margin-bottom:20px;
+}
+
+.conta p{
+  font-size:20px;
+}
+
+.conta{
+  width:100%;
+  padding-top:60px;
+  text-align:center;
+}
+
+.conta-container{
+  background:white;
+  padding:40px;
+  border-radius:25px;
+  width:400px;
+  text-align:center;
+  box-shadow:0 10px 25px rgba(0,0,0,0.1);
+  margin:0 auto;
+}
+
+.conta-container h2{
+  font-size:50px;
+  margin-bottom:20px;
+}
+
+.conta-container p{
+  font-size:22px;
+  margin-top:10px;
+}
+
+.conta-container button{
+  margin-top:20px;
+  padding:12px 20px;
+  border:none;
+  border-radius:12px;
+  background:#b7c29a;
+  color:white;
+  cursor:pointer;
+  font-size:16px;
+}
+
+section{
+  width:100%;
+  display:block;
+}
+
+body{
+  display:block;
+}
+
+.conta-container input{
+  width: 100%;
+  padding: 12%;
+ margin-top: 15px;
+ border: none;
+ border-radius: 12px;
+ font-size: 16px;
+}
+
+.criar-conta{
+  margin-top:15px;
+  font-size:12px !important;
+  color:black;
+  font-family:'Poppins', sans-serif;
+}
+
+.api-btn{
+  margin-bottom:20px;
+  width:40px;
+  height:40px;
+  border:none;
+  border-radius:50%;
+  background:#b7c29a;
+  color:white;
+  font-size:22px;
+  cursor:pointer;
+}
